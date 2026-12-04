@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "mission2",
+ "files": {
+  "BENCH.json": "d714bcf0396f452ad0396dfd7ade36e64bcffa56856e202e5e0c0e52d8e67ef0"
+ },
+ "count": 1
+}

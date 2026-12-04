@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-10-06T20:42:50Z",
+  "host": {
+    "python": "3.14.4",
+    "machine": "x86_64",
+    "cpus": 4,
+    "load_avg_1m": 32.4453125
+  },
+  "storage": "sqlite WAL on tmpfs, one thread, in process",
+  "all_mcpgate_calls_allowed": true,
+  "max_rss_mb": 109.4,
+  "mcpgate_added_p50_ms": 10.688,
+  "mcpgate_added_p99_ms": 70.0968,
+  "results": [
+    {
+      "op": "passport_verify_offline",
+      "n": 2000,
+      "p50_ms": 0.1943,
+      "p95_ms": 0.3634,
+      "p99_ms": 1.4612,
+      "p99_9_ms": 6.8154,
+      "mean_ms": 0.2611,
+      "throughput_per_s": 3824.3,
+      "cpu_ms_per_op": 0.2037
+    },
+    {
+      "op": "passport_verify_online",
+      "n": 2000,
+      "p50_ms": 1.6252,
+      "p95_ms": 2.4206,
+      "p99_ms": 4.6664,
+      "p99_9_ms": 20.421,
+      "mean_ms": 1.7922,
+      "throughput_per_s": 557.4,
+      "cpu_ms_per_op": 1.6492
+    },
+    {
+      "op": "capability_lookup",
+      "n": 2000,
+      "p50_ms": 0.835,
+      "p95_ms": 1.835,
+      "p99_ms": 4.0133,
+      "p99_9_ms": 27.0009,
+      "mean_ms": 1.0636,
+      "throughput_per_s": 939.0,
+      "cpu_ms_per_op": 0.8487
+    },
+    {
+      "op": "delegation_verify",
+      "n": 2000,
+      "p50_ms": 0.8499,
+      "p95_ms": 1.2087,
+      "p99_ms": 3.2406,
+      "p99_9_ms": 10.0044,
+      "mean_ms": 0.9575,
+      "throughput_per_s": 1041.9,
+      "cpu_ms_per_op": 0.8639
+    },
+    {
+      "op": "revocation_check_identity",
+      "n": 2000,
+      "p50_ms": 0.4876,
+      "p95_ms": 1.0801,
+      "p99_ms": 3.2889,
+      "p99_9_ms": 13.1874,
+      "mean_ms": 0.6432,
+      "throughput_per_s": 1551.4,
+      "cpu_ms_per_op": 0.5082
+    },
+    {
+      "op": "authority_evaluation_check_action",
+      "n": 2000,
+      "p50_ms": 3.0406,
+      "p95_ms": 9.656,
+      "p99_ms": 42.1292,
+      "p99_9_ms": 110.4359,
+      "mean_ms": 4.655,
+      "throughput_per_s": 214.7,
+      "cpu_ms_per_op": 3.0648
+    },
+    {
+      "op": "authorization_verify_and_consume",
+      "n": 2000,
+      "p50_ms": 3.8879,
+      "p95_ms": 11.8693,
+      "p99_ms": 31.5718,
+      "p99_9_ms": 215.1711,
+      "mean_ms": 5.8316,
+      "throughput_per_s": 171.4,
+      "cpu_ms_per_op": 3.9044
+    },
+    {
+      "op": "mcpgate_without_identity_fabric",
+      "n": 2000,
+      "p50_ms": 0.6515,
+      "p95_ms": 2.3909,
+      "p99_ms": 4.7621,
+      "p99_9_ms": 15.5704,
+      "mean_ms": 0.9505,
+      "throughput_per_s": 1051.2,
+      "cpu_ms_per_op": 0.6915
+    },
+    {
+      "op": "mcpgate_with_identity_fabric",
+      "n": 2000,
+      "p50_ms": 11.3395,
+      "p95_ms": 30.6428,
+      "p99_ms": 74.8589,
+      "p99_9_ms": 195.0772,
+      "mean_ms": 15.0927,
+      "throughput_per_s": 66.2,
+      "cpu_ms_per_op": 11.1664
+    }
+  ],
+  "caveats": [
+    "in-process, single host, no network/HTTP/consensus",
+    "numbers depend on host load at run time",
+    "the WITH path includes request-signature verification, nonce write and authorization consume"
+  ]
+}
